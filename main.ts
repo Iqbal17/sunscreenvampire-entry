@@ -57,16 +57,39 @@
  *   pun, no "SPF 5000" escalation joke — the field's first reach is
  *   the coffin; ours is a travel document and a brunch table.
  *   (5) Craft: one breath, three beats (the sentence, the passport,
- *   the payoff), every word earning its place; 153 characters, well
+ *   the payoff), every word earning its place; 152 characters, well
  *   inside the 199 cap.
  *   Verdict: wins on 2, 3 and 4 at once, and loses nothing on 1 or 5.
+ *
+ * PASS 2 REVISION — why the line below replaced candidate C:
+ *   "You've dodged the sunrise for 400 years — one bottle of SPF 50
+ *    makes you a daywalker, and the only thing the sun takes from you
+ *    now is your table at brunch."
+ *   (1) On-subject: unchanged — sunrise-dodging vampire + SPF 50, both
+ *   named. "Daywalker" is vampire lore in a single word.
+ *   (2) Funny: sharper. C's punchline was "dawn becomes brunch", which
+ *   tells the joke; the new punchline SHOWS it — the sun used to take
+ *   your life, and now the worst it can do is take your brunch table.
+ *   The threat downgrades from executioner to a reservation problem,
+ *   which is a twist on the vampire's problem itself, not a garnish.
+ *   (3) Convincing: stronger. "Makes you a daywalker" names the exact
+ *   transformation the vampire is buying in one word, and "one bottle"
+ *   keeps the purchase trivial against 400 years of hiding.
+ *   (4) Original: same fresh lane as C (passport/daywalker/brunch),
+ *   but the "table at brunch" payoff is a detail the field will not
+ *   reach for first — most entries stop at "now you can go outside".
+ *   (5) Craft: tighter. "Dodged the sunrise" is active where C's
+ *   "spent ... hiding" was passive; "death sentence" (heavy, expected)
+ *   is gone. 156 characters, one breath, three beats.
+ *   Verdict: beats C on 2, 3 and 5, ties it on 1 and 4 — it is the
+ *   final line.
  */
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "You spent 400 years hiding from the sun — SPF 50 is your passport to daylight: one bottle and dawn stops being a death sentence and starts being brunch.";
+  "You've dodged the sunrise for 400 years — one bottle of SPF 50 makes you a daywalker, and the only thing the sun takes from you now is your table at brunch.";
 
 const MIN_CHARS = 1;
 const MAX_CHARS = 199;
